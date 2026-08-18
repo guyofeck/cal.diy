@@ -1,0 +1,7 @@
+{
+  "previewPort": 3000,
+  "healthPath": "/auth/setup?step=1",
+  "startCommand": "docker compose -f docker-compose.base44.yml up -d",
+  "secrets": [],
+  "verifiedAtCommit": "176037d0afbe572f870a3c702985e7cd83fe6c0c"
+}
